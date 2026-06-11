@@ -1,0 +1,22 @@
+{
+  "project_name": "Sunset Luxury Apartments",
+  "building_type": "residential",
+  "address": "123 Ocean Boulevard, Miami Beach, FL 33139",
+  "city": "Miami Beach",
+  "state": "FL",
+  "num_floors": 12,
+  "total_area_sqm": 8500,
+  "architectural_style": "modern luxury",
+  "facade_materials": ["glass", "white concrete", "steel"],
+  "color_scheme": ["white", "blue accent", "gold trim"],
+  "special_features": [
+    "infinity pool on rooftop",
+    "oceanfront balconies",
+    "marble lobby",
+    "fitness center",
+    "underground parking",
+    "24/7 concierge"
+  ],
+  "video_duration_seconds": 8,
+  "video_style": "cinematic luxury"
+}

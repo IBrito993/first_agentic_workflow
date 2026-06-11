@@ -1,0 +1,22 @@
+{
+  "project_name": "Tech Hub Office Tower",
+  "building_type": "commercial",
+  "address": "456 Silicon Avenue, San Francisco, CA 94105",
+  "city": "San Francisco",
+  "state": "CA",
+  "num_floors": 20,
+  "total_area_sqm": 15000,
+  "architectural_style": "contemporary glass",
+  "facade_materials": ["reflective glass", "aluminum", "steel frame"],
+  "color_scheme": ["silver", "blue glass", "dark gray"],
+  "special_features": [
+    "sky lounge on 20th floor",
+    "green roof with solar panels",
+    "ground floor retail",
+    "modern lobby with digital art",
+    "bike storage and showers",
+    "EV charging stations"
+  ],
+  "video_duration_seconds": 8,
+  "video_style": "architectural"
+}

@@ -1,0 +1,79 @@
+{
+  "building": {
+    "name": "Marina Heights Tower",
+    "address": {
+      "street_address": "789 Harbor Drive",
+      "district": "Downtown",
+      "city": "San Francisco",
+      "state": "CA",
+      "postal_code": "94105",
+      "country": "USA",
+      "formatted": "789 Harbor Drive, Downtown, San Francisco, CA 94105",
+      "geo": {
+        "latitude": 37.7749,
+        "longitude": -122.4194,
+        "geocoding_notes": "Coordinates approximate to San Francisco downtown waterfront area"
+      }
+    },
+    "physical_characteristics": {
+      "type": "residential",
+      "floors": 24,
+      "total_area_sqm": 18500,
+      "total_units": 156,
+      "architectural_style": "contemporary glass tower"
+    },
+    "facade": {
+      "materials": ["glass curtain wall", "steel frame", "aluminum panels"],
+      "color_scheme": [
+        {
+          "name": "midnight blue glass",
+          "hex": "#1a2332"
+        },
+        {
+          "name": "brushed aluminum",
+          "hex": "#c0c0c0"
+        },
+        {
+          "name": "warm bronze accents",
+          "hex": "#8b6914"
+        }
+      ]
+    },
+    "common_areas_and_amenities": [
+      "Infinity pool with bay views",
+      "Rooftop terrace with fire pits",
+      "24/7 concierge service",
+      "State-of-the-art fitness center",
+      "Yoga and meditation studio",
+      "Private theater room",
+      "Business center with conference rooms",
+      "Pet spa and grooming station",
+      "Wine storage lockers",
+      "Bicycle storage and repair station",
+      "Electric vehicle charging stations",
+      "Package receiving room with refrigerated lockers"
+    ],
+    "technical_and_finish_specs": {
+      "windows": "Floor-to-ceiling triple-glazed low-E glass windows",
+      "bathrooms": "Italian marble vanities with Hansgrohe fixtures",
+      "flooring": "Wide-plank engineered oak flooring throughout",
+      "kitchen_countertop": "Quartz waterfall-edge countertops",
+      "kitchen_appliances_included": [
+        "Bosch panel-ready refrigerator",
+        "Bosch 5-burner gas range",
+        "Bosch convection oven",
+        "Bosch dishwasher",
+        "Built-in microwave drawer",
+        "Wine refrigerator"
+      ]
+    },
+    "sources": {
+      "address_published_online": "Example property - architectural render",
+      "notes": "Sample building showcasing v2 JSON format with comprehensive specifications for luxury high-rise development"
+    }
+  },
+  "video": {
+    "duration_seconds": 8,
+    "style": "cinematic luxury"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "building": {
+    "name": "Andes Macul",
+    "address": {
+      "street_address": "Los Clarines 3093",
+      "district": "Macul",
+      "city": "Santiago",
+      "state": null,
+      "postal_code": null,
+      "country": "Chile",
+      "formatted": "Los clarines 3093, Macul, Santiago de chile",
+      "geo": {
+        "latitude": null,
+        "longitude": null,
+        "geocoding_notes": "Unable to retrieve exact latitude/longitude from accessible public sources during lookup (multiple sources blocked or did not expose coordinates directly)."
+      }
+    },
+    "physical_characteristics": {
+      "type": "residential",
+      "floors": 15,
+      "total_area_sqm": null,
+      "total_units": 87,
+      "architectural_style": "modern residential tower"
+    },
+    "facade": {
+      "materials": ["concrete", "glass", "charcoal cladding"],
+      "color_scheme": [
+        {
+          "name": "Charcoal / near-black facade",
+          "hex": "#232524"
+        },
+        {
+          "name": "Very dark graphite",
+          "hex": "#15161b"
+        },
+        {
+          "name": "Medium concrete gray (balconies / slabs)",
+          "hex": "#62645e"
+        },
+        {
+          "name": "Light gray / off-white concrete",
+          "hex": "#d0d6da"
+        },
+        {
+          "name": "Neutral gray accents",
+          "hex": "#9da0a2"
+        }
+      ]
+    },
+    "common_areas_and_amenities": [
+      "Rooftop BBQ / viewpoint (quincho mirador)",
+      "Gym",
+      "Pet spa",
+      "Pet zone",
+      "E-commerce / delivery room (with refrigerator)",
+      "Jacuzzi-style pool",
+      "Controlled access",
+      "Gated condominium",
+      "Concierge / front desk",
+      "Parking"
+    ],
+    "technical_and_finish_specs": {
+      "windows": "PVC framed windows with double glazing (thermopanel)",
+      "bathrooms": "Shower doors",
+      "flooring": "Water-resistant vinyl flooring with sound attenuation",
+      "kitchen_countertop": "Granite countertop",
+      "kitchen_appliances_included": [
+        "Range hood",
+        "Vitroceramic cooktop",
+        "Electric oven",
+        "Microwave"
+      ]
+    },
+    "sources": {
+      "address_published_online": "Enlace Inmobiliario / Assetplan listing",
+      "notes": "Floors/apartment count, finishes and amenities were taken from the provided brochure PDF; additional amenities (controlled access, concierge, parking, condo) were corroborated via the Assetplan building page."
+    }
+  },
+  "video": {
+    "duration_seconds": 8,
+    "style": "cinematic"
+  }
+}
